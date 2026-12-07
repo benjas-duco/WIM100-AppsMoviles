@@ -7,7 +7,7 @@ El proyecto tiene tres partes: la **app Android** (Kotlin + Jetpack Compose), un
 ## Integrantes
 
 - Benjamín Soto
-- Miguel Gonzales
+- Miguel Gonzalez
 
 ## Funcionalidades implementadas
 
